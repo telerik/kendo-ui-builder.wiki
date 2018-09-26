@@ -1,1 +1,1 @@
-* [Onboarding](https://github.com/telerik/k2/blob/master/docs/onboarding.md)
+* [Official website](https://www.telerik.com/kendo-ui-builder/documentation/)
